@@ -126,7 +126,7 @@ services:
       <<: *healthcheck
 
   postgres:
-    image: postgres:18-alpine
+    image: postgres:18.4-alpine
     restart: unless-stopped
     networks:
       - oneuptime
@@ -141,7 +141,7 @@ services:
       <<: *healthcheck
 
   clickhouse:
-    image: clickhouse/clickhouse-server:26.4
+    image: clickhouse/clickhouse-server:26.5-alpine
     restart: unless-stopped
     networks:
       - oneuptime
@@ -157,7 +157,7 @@ services:
       <<: *healthcheck
 
   redis:
-    image: redis:8.2-alpine
+    image: redis:8.8-alpine
     restart: unless-stopped
     networks:
       - oneuptime
