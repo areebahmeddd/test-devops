@@ -72,7 +72,7 @@
 | Telegram                           | Yes - native                 | Yes - workflow component          | Yes - native contact point                        |
 | PagerDuty                          | Yes - native                 | No native integration             | Yes - native contact point                        |
 | OpsGenie                           | Yes - native                 | No native integration             | Yes - native contact point                        |
-| Jira Service Management (Ops)      | Yes - native (v2.3.2, [PR #6830](https://github.com/louislam/uptime-kuma/pull/6830)) | No native | OSS: No. Cloud IRM: No (Jira integration creates project issues, not JSM Ops Alerts) |
+| Jira Service Management (Ops)      | Yes - native (v2.4, [PR #6830](https://github.com/louislam/uptime-kuma/pull/6830)) | No native | OSS: No. Cloud IRM: No (Jira integration creates project issues, not JSM Ops Alerts) |
 | Jira Software (project issues)     | No native integration        | No native integration             | OSS: No. Cloud IRM: Yes - [native Jira integration](https://grafana.com/docs/grafana-cloud/alerting-and-irm/irm/integrations/dev-and-operations/jira/) |
 | GitHub Issues                      | No native integration        | No native integration             | OSS: No. Cloud IRM: Yes - [native GitHub integration](https://grafana.com/docs/grafana-cloud/alerting-and-irm/irm/integrations/dev-and-operations/github/) |
 | Grafana OnCall                     | Yes - native                 | No native integration             | OSS: No (OnCall archived). Cloud IRM: built-in    |
